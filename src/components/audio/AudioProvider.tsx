@@ -7,9 +7,6 @@ import {
   useEffect,
   type ReactNode,
 } from 'react'
-import type { QariId } from '@/types/quran'
-import { useSettings } from '@/app/providers'
-
 interface AudioTrack {
   surah: number
   ayah: number
@@ -55,8 +52,6 @@ export function AudioProvider({ children }: { children: ReactNode }) {
   const [duration, setDuration] = useState(0)
   const [volume, setVolumeState] = useState(1)
   const [repeatMode, setRepeatMode] = useState<'none' | 'ayah' | 'surah'>('none')
-
-  const { settings } = useSettings()
 
   useEffect(() => {
     const el = new Audio()

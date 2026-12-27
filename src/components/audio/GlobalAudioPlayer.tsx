@@ -17,8 +17,6 @@ export function GlobalAudioPlayer() {
 
   if (!current) return null
 
-  const pct = duration > 0 ? (progress / duration) * 100 : 0
-
   return (
     <div className="fixed bottom-16 left-0 right-0 z-40 border-t border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 shadow-lg md:bottom-0 safe-bottom">
       <div className="mx-auto flex max-w-3xl items-center gap-3">
